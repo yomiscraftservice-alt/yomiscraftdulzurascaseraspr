@@ -1,0 +1,25 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --accent: #e788b1;
+  --accent-2: #7ec8c6;
+  --bg: #fff8fb;
+  --text: #3d2b3d;
+  --muted: #9d7a9d;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
